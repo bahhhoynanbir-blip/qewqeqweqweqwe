@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "denezoclient",
+  "version": "${version}",
+  "name": "Denezo Client",
+  "description": "Denezo Client: yuvarlak modül menüsü, D Point ve market, günlük görevler, kozmetikler (şeytan kanatları, neon kulaklar, mor aura), HUD paketi, özel ana menü. Sadece istemci.",
+  "authors": [
+    "Denezo"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.denezo.client.DenezoClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    {
+      "config": "denezoclient.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "icon": "assets/denezoclient/icon.png",
+  "contact": {
+    "homepage": "https://github.com/"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [
+        "client"
+      ],
+      "links": {
+        "modmenu.discord": "https://discord.gg/"
+      }
+    }
+  }
+}
